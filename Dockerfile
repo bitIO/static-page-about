@@ -1,4 +1,4 @@
-FROM nginx:alpine@sha256:713fc2ebfd92e8217db451477182ee91944b123d2b1ee9fd5a8c6e91ca6c3a11
+FROM nginx:alpine@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb
 
 COPY index.html /usr/share/nginx/html/
 COPY index-brutalist.html /usr/share/nginx/html/
